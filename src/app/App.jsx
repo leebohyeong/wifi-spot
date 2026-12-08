@@ -1,8 +1,8 @@
 import { Routes, Route, Navigate } from "react-router-dom"
-import Layout from './../components/Layout'
-import MapPage from './../pages/MapPage'
-import FavoritesPage from './../pages/FavoritesPage'
-import AboutPage from './../pages/AboutPage'
+import Layout from '../components/Layout'
+import MapPage from '../pages/MapPage'
+import FavoritesPage from '../pages/FavoritesPage'
+import AboutPage from '../pages/AboutPage'
 
 function App() {
 
